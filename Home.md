@@ -5,12 +5,15 @@ It contains base classes for views and viewmodels, specific platform controls, p
 This is an ongoing project and every help/suggestion is welcome :)
 
 ## Current Version Info
-- **MvxExtensions: 6.0.0 - In Development**
+- **MvxExtensions: 6.0.1**
 	- **MvvmCross: 6.2.0**
 	- **Android API: 27 (8.1 Oreo)**
 	- **Xamarin Android Support Libraries: 27.0.2.1**
 
 ## Changelog
+- **2018/09/28 - v6.0.1**
+  - Applied automatic deployment
+  - Improved nuget package information
 - **2018/09/27 - v6.0.0**
   - Reset major version to 6 to pair with Mvx version
   - Continuation of the code port for .NetStandard and support for Mvx 6+
