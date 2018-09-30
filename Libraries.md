@@ -26,6 +26,14 @@ Includes base classes for views and view models, and some features and accelerat
 - **Application.cs**: Inherits from MvxApplication and configures the app to use the `SingletonViewModelLocator`
 
 ## Droid
+- **Components**: Base folder where custom Bindings, Tagrets and Controls can be found
+    - **Binding**: Binding registration related classes
+    - **Controls**: Home of custom controls
+        - **DecimalEditText**: Control that handles decimal values
+        - **NumericEditText**: Control that handles integer values
+    - **Targets**: Several targets for base and custom controls
+- **Extensions**
+    - **WeakSubscriptionExtensions.cs**: Enables weak subscriptions of events. Will be improved by new event subscriptions that are identified as useful to have here.
 - **Presenters**
     - **AndroidViewPresenter.cs**: Inherits from `MvxAndroidPresenter` and provides the implementation for the `ClearStack` and `RemoveSelf` navigation modes. Used by default in the `AndroidSetup.cs`
 - **Resources**: Contains several resources used in the controls
