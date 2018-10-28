@@ -26,7 +26,7 @@ Includes base classes for views and view models, and some features and accelerat
 - **Application.cs**: Inherits from MvxApplication and configures the app to use the `SingletonViewModelLocator`
 
 ## Droid
-- **Components**: Base folder where custom Bindings, Tagrets and Controls can be found
+- **Components**: Base folder where custom Bindings, Targets and Controls can be found
     - **Binding**: Binding registration related classes
     - **Controls**: Home of custom controls
         - **DecimalEditText**: Control that handles decimal values
@@ -51,3 +51,18 @@ Includes base classes for views and view models, and some features and accelerat
 - **Views**
     - **ActivityBase.cs**: Inherits from `MvxApplication` and provides out of the box behaviour control implementation for the common funcionalities provided in the viewmodel base class, including handling of generic message subscription, and also promp messages. It also provides notification managment and context options management.
     - **DialogCancelListener.cs**: Cancel listener used in the prompt dialogs
+	
+## iOS
+- **Components**: Base folder where custom Bindings, Targets and Controls can be found
+    - **Binding**: Binding registration related classes
+    - **Controls**: Home of custom controls
+        - **LoadingOverlay**: Default implementation for a loading indicator the cover the whole view and prevents the user from interacting with any control in the view
+    - **Interfaces**: Generic interfaces to be used in controls
+- **Presenters**
+    - **iOSViewPresenter.cs**: Inherits from `MvxIosViewPresenter` and provides the implementation for the `ClearStack` and `RemoveSelf` navigation modes. Used by default in the `iOSSetup.cs`
+- **Setup**
+    - **iOSSetup.cs**: Inherits from MvxIosSetup, and it registers the custom presenter
+- **Views**
+    - **TableViewControllerBase.cs**: Inherits from `MvxTableViewController` and provides out of the box behaviour control implementation for the common funcionalities provided in the viewmodel base class, including handling of generic message subscription, and also promp messages. It also provides notification managment and context options management.
+	- **ViewControllerBase.cs**: Inherits from `MvxViewController` and provides out of the box behaviour control implementation for the common funcionalities provided in the viewmodel base class, including handling of generic message subscription, and also promp messages. It also provides notification managment and context options management.
+- **ApplicationDelegate.cs**: Inherits from `MvxApplicationDelegate` and provides an application entry point, using the `iOSSetup` and base setup class
