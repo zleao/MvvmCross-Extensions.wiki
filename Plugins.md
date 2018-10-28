@@ -9,7 +9,7 @@ Provides several device information such as: Manufacturer, Model, Brand, Camera 
 ## Logger
 It provides simple file logging mechanism. It also provides methods to log execution times. This plugins is dependent of the storage plugin to save information to files.
 - **Droid**: Implemented
-- **iOS**: Future release...
+- **iOS**: Implemented
 
 ## Notification
 Plugin inspired in the Messenger plugin of the MvvmCross framework. It provides OneWay and TwoWay message notification capabilities. Is also provides Background and UI message subscription.
