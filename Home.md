@@ -5,12 +5,24 @@ It contains base classes for views and viewmodels, specific platform controls, p
 This is an ongoing project and every help/suggestion is welcome :)
 
 ## Current Version Info
-- MvxExtensions: **6.1.0**
-	- MvvmCross: **6.2.0**
-	- Android API: **27 (8.1 Oreo)**
-	- Xamarin Android Support Libraries: **27.0.2.1**
+- MvxExtensions: **6.2.0**
+	- MvvmCross: **6.4.2**
+	- Xamarin.Forms: **4.5.0.617**
+	- Android Target: **10.0**
+	- UWP Target: **10.0.18362**
+
+## Future Releases
+- Add further functionality for Xamarin.Forms
+- Add functionality on an as-needed basis
 
 ## Changelog
+- **2020/04/11 - v6.2.0**
+  - Updated to current MvvmCross version (6.4.2)
+  - Breaking change in the [StorageLocation](https://github.com/zleao/MvvmCross-Extensions/blob/master/Plugins/Storage/Models/StorageLocation.cs) enum of the Storage plugin. It now follows a closer wording to the one used in [Xamarin.Essentials](https://github.com/xamarin/Essentials/blob/develop/Xamarin.Essentials/FileSystem/FileSystem.shared.cs)
+  - Moved the Android.Support library to a separate nuget package (`MvxExtensions.Droid.Support`)
+  - Added UWP support for the Plugins and `ContentPage`
+  - Fixed some minor bugs
+  - New sample using Xamarin.Forms (iOS version not tested)
 - **2018/10/28 - v6.1.0**
   - Major refactoring of Plugin.Storage, including the separation into 2 interfaces:
     - IStoragePlugin
@@ -44,8 +56,3 @@ This is an ongoing project and every help/suggestion is welcome :)
   - Removed strong reference events from ViewModel
   - Added new features in all modules (see description for more details)
 - **2014/04/14** First version of the utilities.
- 
-## Future Releases
-- Add further functionality for Android platform (controls, bindings, plugins, etc...)
-- Continue to ddd support for iOS
-- Pass some of the functionality to the code base of MvvmCross (after discussion and approval from MvvmCross moderators)
