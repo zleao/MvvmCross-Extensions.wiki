@@ -1,6 +1,16 @@
 # Libraries
 Includes base classes for views and view models, and some features and accelerators for more common usage in apps.
 
+## MvxExtensions.Core
+Intended to provide some of the `MvxExtensions` functionalities, with a reduced footprint of dependencies, meaning that this package does not depend on any other `MvxExtensions` package.
+- **Extensions**: Set of methods to accelerate the usage of common functionalities
+- **ViewModels**
+	- **CoreViewModel.cs**: Contains several core implementations including:
+		-  `PropertyChanged` notifications propagation handling (see: [PropertyChanged Event Propagation](https://github.com/zleao/MvvmCross-PropertyChangedEventPropagation))
+		-  Base async execution of code, with `IsBusy` context `DoWorkAsync`
+	- **CoreViewModel.Param.cs**: Variant that allows to send an input parameter to the viewmodel, following `IMvxViewModel<TParameter>` implementation
+	- **CoreViewModel.ResultAndParam**: Variant that allows to send an input parameter to the viewmodel and send back a result after completion, following `IMvxViewModel<TParameter, TResult>` implementation
+	- **CoreViewModelResult.cs**: Helper class for the `CoreViewModel.ResultAndParam` implementation
 ## MvxExtensions
 - **Attributes**
     - **DependsOnAttribute.cs**: Allows the configuration of properties and/or methods to react on `PropertyChangeEvent` of a specific property
@@ -21,8 +31,12 @@ Includes base classes for views and view models, and some features and accelerat
 - **Statics**
     - **NavigationModes.cs**: Identifiers used for the navigation extensions that provide `ClearStack` and `RemoveSelf`
 - **ViewModels**
-    - **SingletonViewModelLocator.cs**: Implementation of the viewmodel locator that supports the usage of the `SingletonViewModelAttribute`
-    - **ViewModel.cs**: Base class to be inherited by viewmodels. It contains several base implementations that allow to normalize behaviour across the app. It handles `PropertyChanged` notifications propagation (see: [PropertyChanged Event Propagation](https://github.com/zleao/MvvmCross-PropertyChangedEventPropagation)). It provides notification subscription and management and also gives access to resource localization.
+	- **ViewModel.cs**: Inherits from `MvxEntesions.Core.ViewModels.CoreViewModel` and provides some extra features allow behaviour normalization across the application, including:
+		- Notification management (Subscription, Publish, Delayed Message Handling, Base massage behaviour)
+		- Text resources localization 
+	- **ViewModel.Param.cs**: Variant that allows to send an input parameter to the viewmodel, following `IMvxViewModel<TParameter>` implementation
+	- **ViewModel.ResultAndParam**: Variant that allows to send an input parameter to the viewmodel and send back a result after completion, following `IMvxViewModel<TParameter, TResult>` implementation
+	- **ViewModelResult.cs**: Helper class for the `ViewModel.ResultAndParam` implementation
 - **Application.cs**: Inherits from MvxApplication and configures the app to use the `SingletonViewModelLocator`
 
 ## Platforms

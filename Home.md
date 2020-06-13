@@ -5,7 +5,7 @@ It contains base classes for views and viewmodels, specific platform controls, p
 This is an ongoing project and every help/suggestion is welcome :)
 
 ## Current Version Info
-- MvxExtensions: **6.2.0**
+- MvxExtensions: **6.3.0**
 	- MvvmCross: **6.4.2**
 	- Xamarin.Forms: **4.5.0.617**
 	- Android Target: **10.0**
@@ -16,6 +16,10 @@ This is an ongoing project and every help/suggestion is welcome :)
 - Add functionality on an as-needed basis
 
 ## Changelog
+- **2020/06/13 - v6.3.0**
+  - Moved some core functionality to a separate package to reduce footprint related to  used dependencies.
+    - Created a new project/package `MvxExtensions.Core` that includes so far, basic viewmodel implementation that supports 'DependsOn' and 'DoWorkAsync'
+  - Added implementation for viewmodels that can receive input and send back a result   
 - **2020/04/11 - v6.2.0**
   - Updated to current MvvmCross version (6.4.2)
   - Breaking change in the [StorageLocation](https://github.com/zleao/MvvmCross-Extensions/blob/master/Plugins/Storage/Models/StorageLocation.cs) enum of the Storage plugin. It now follows a closer wording to the one used in [Xamarin.Essentials](https://github.com/xamarin/Essentials/blob/develop/Xamarin.Essentials/FileSystem/FileSystem.shared.cs)
