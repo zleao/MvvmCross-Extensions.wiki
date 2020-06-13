@@ -16,6 +16,8 @@ This is an ongoing project and every help/suggestion is welcome :)
 - Add functionality on an as-needed basis
 
 ## Changelog
+- **2020/06/13 - v6.3.1**
+	- Added support for SourceLink with github 
 - **2020/06/13 - v6.3.0**
   - Moved some core functionality to a separate package to reduce footprint related to  used dependencies.
     - Created a new project/package `MvxExtensions.Core` that includes so far, basic viewmodel implementation that supports 'DependsOn' and 'DoWorkAsync'
