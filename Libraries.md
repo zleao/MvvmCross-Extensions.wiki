@@ -7,7 +7,7 @@ Intended to provide some of the `MvxExtensions` functionalities, with a reduced 
 - **ViewModels**
 	- **CoreViewModel.cs**: Contains several core implementations including:
 		-  `PropertyChanged` notifications propagation handling (see: [PropertyChanged Event Propagation](https://github.com/zleao/MvvmCross-PropertyChangedEventPropagation))
-		-  Base async execution of code, with `IsBusy` context `DoWorkAsync`
+		-  Base async execution of code, with `IsBusy` context, using `DoWorkAsync` or `DoWorkAsync<T>`
 	- **CoreViewModel.Param.cs**: Variant that allows to send an input parameter to the viewmodel, following `IMvxViewModel<TParameter>` implementation
 	- **CoreViewModel.ResultAndParam**: Variant that allows to send an input parameter to the viewmodel and send back a result after completion, following `IMvxViewModel<TParameter, TResult>` implementation
 	- **CoreViewModelResult.cs**: Helper class for the `CoreViewModel.ResultAndParam` implementation
