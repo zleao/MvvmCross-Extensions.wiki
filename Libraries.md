@@ -57,6 +57,7 @@ Intended to provide some of the `MvxExtensions` functionalities, with a reduced 
 - **Views**
     - **ActivityBase.cs**: Inherits from `MvxApplication` and provides out of the box behaviour control implementation for the common functionalities provided in the viewmodel base class, including handling of generic message subscription, and also prompt messages. It also provides notification management and context options management.
     - **DialogCancelListener.cs**: Cancel listener used in the prompt dialogues
+    - **AndroidApplication.cs**: MvxExtensions own implementation of `MvxAndroidApplication` that provides base support for `AndroidSetup` and custom controls present in MvxExtensions
 	
 ### iOS
 - **Components**: Base folder where custom Bindings, Targets and Controls can be found

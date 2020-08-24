@@ -5,9 +5,9 @@ It contains base classes for views and viewmodels, specific platform controls, p
 This is an ongoing project and every help/suggestion is welcome :)
 
 ## Current Version Info
-- MvxExtensions: **6.3.2**
-	- MvvmCross: **6.4.2**
-	- Xamarin.Forms: **4.5.0.617**
+- MvxExtensions: **7.0.0**
+	- MvvmCross: **7.0.0**
+	- Xamarin.Forms: **4.8.0.1269**
 	- Android Target: **10.0**
 	- UWP Target: **10.0.18362**
 
@@ -16,6 +16,8 @@ This is an ongoing project and every help/suggestion is welcome :)
 - Add functionality on an as-needed basis
 
 ## Changelog
+- **2020/08/24 - v7.0.0**
+	- Implement support for [MvvmCross v7.0.0](https://www.mvvmcross.com/mvvmcross-7.0.0-release/)
 - **2020/06/16 - v6.3.2**
 	- Ensure `DependsOn.PropertyChanged` is always called in UI Thread
 	- Add a `CoreViewModel.DoWorkAsync<T>` method that returns an object of type `T` 
